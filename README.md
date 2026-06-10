@@ -10,20 +10,20 @@ Right now it's threshhold is set to 0.5 or 50%, this means it won't decide what 
 - YOLOv8 model integration
 - Bounding boxes and labels
 
-#Installation
+# Installation
 
-'''bash
+```bash
 pip install ultralytics opencv-python
-'''
+```
 
-#Usage
-'''bash
+# Usage
+```bash
 python webcam-detection.py
-'''
+```
 
-#Model 
+# Model 
 Uses the yolov8n model, u can switch to yolo11vn based on your processing capabilities
 
-#Author
-Me,Him: Rosheed
+# Author
+ME, HIM: Rosheed
 
